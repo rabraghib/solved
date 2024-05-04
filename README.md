@@ -54,4 +54,4 @@ clang-format -i -style="{BasedOnStyle: WebKit, BreakBeforeBraces: Attach}" <file
 
 ---
 
-<p align="center">Made with ❤️ by <a href="https://www.rabraghib.me">Rabyâ Raghib</a></p>
+<p align="center">Made with ❤️ by <a href="https://rabraghib.com/">Rabyâ RAGHIB</a></p>
